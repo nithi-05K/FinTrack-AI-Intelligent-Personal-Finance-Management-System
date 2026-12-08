@@ -1,6 +1,19 @@
-# Smart Expense Tracker | MERN Stack Project 🚀
+# 💰 FinTrack AI – Intelligent Personal Finance Management System
 
-A modern full-stack Expense Tracker application built using the MERN Stack (MongoDB, Express.js, React.js, Node.js). This application helps users manage income and expenses with real-time balance calculation through a clean and responsive dashboard UI.
+\<p align="center">
+&#x20; \<strong>Track your finances. Manage your budgets. Make smarter financial decisions with AI.\</strong>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/React-19-blue?logo=react](https://img.shields.io/badge/React-19-blue?logo=react)" />
+&#x20; \<img src="[https://img.shields.io/badge/Node.js-Backend-green?logo=node.js](https://img.shields.io/badge/Node.js-Backend-green?logo=node.js)" />
+&#x20; \<img src="[https://img.shields.io/badge/Express.js-Framework-lightgrey?logo=express](https://img.shields.io/badge/Express.js-Framework-lightgrey?logo=express)" />
+&#x20; \<img src="[https://img.shields.io/badge/MongoDB-Database-green?logo=mongodb](https://img.shields.io/badge/MongoDB-Database-green?logo=mongodb)" />
+&#x20; \<img src="[https://img.shields.io/badge/Tailwind_CSS-Styling-38B2AC?logo=tailwindcss](https://img.shields.io/badge/Tailwind_CSS-Styling-38B2AC?logo=tailwindcss)" />
+&#x20; \<img src="[https://img.shields.io/badge/AI-Gemini-blue?logo=google](https://img.shields.io/badge/AI-Gemini-blue?logo=google)" />
+\</p>
+
+---
 
 ## 🌐 Live Demo
 Frontend: https://smart-expense-tracker-backend-theta.vercel.app/
@@ -10,155 +23,183 @@ Backend:  https://smart-expense-tracker-api-4yqz.onrender.com
 
 ## 📌 Project Overview
 
-Smart Expense Tracker is a full-stack MERN application designed to simplify personal finance management through real-time income and expense tracking.
-Users can add income and expense transactions, monitor balance dynamically, and manage financial records efficiently through an organized dashboard interface.
-This project demonstrates frontend-backend integration, REST API development, MongoDB CRUD operations, and responsive UI design using the MERN stack.
-The frontend is developed using React.js and Tailwind CSS, while the backend is built using Node.js and Express.js. MongoDB Atlas is used as the cloud database for storing transaction data.
+FinTrack AI is an intelligent personal finance management system designed to help users track their income and expenses, manage monthly budgets, monitor savings goals, and understand their financial habits.
+
+The application provides a centralized dashboard for managing personal finances. It also includes an AI-powered Personal Spending Advisor that analyzes the authenticated user's transaction history, budgets, and savings goals to provide personalized financial insights and recommendations.
+
+The system combines full-stack web development, secure user authentication, financial analytics, and Generative AI to support smarter financial decision-making.
 
 ---
 
-## ✨ Features
+## ✨ Key Features
 
-- Add Income Transactions
-- Add Expense Transactions
-- Delete Transactions
-- Real-Time Balance Calculation
-- Income & Expense Summary
-- Dynamic and Responsive Dashboard
-- REST API Integration
-- MongoDB Cloud Database Storage
-- Full MERN Stack Architecture
+### 1. User Authentication and Security
 
----
+- User registration and login.
+- Secure password hashing using bcrypt.
+- JWT-based authentication using HttpOnly cookies.
+- Protected routes and user-specific data access.
+- CSRF and origin validation for state-changing requests.
 
-## 🛠 Tech Stack
+### 2. Transaction Management
 
-### Frontend
-- React.js
-- Tailwind CSS
-- Axios
+- Add, view, update, and delete transactions.
+- Record income and expenses.
+- Organize transactions by category.
+- View transaction history.
 
-### Backend
-- Node.js
-- Express.js
+### 3. Budget Management
 
-### Database
-- MongoDB Atlas
+- Create an overall monthly spending budget.
+- Set category-wise monthly budgets.
+- Edit or remove existing budgets.
+- Monitor spending against budget limits.
 
 ### Deployment
 - Vercel
 - Render
 
-### Version Control
-- Git & GitHub
+- Create personal savings goals.
+- Set target amounts and track progress.
+- Record contributions toward savings goals.
+- Monitor the remaining amount required to achieve each goal.
+
+### 5. AI-Powered Personal Spending Advisor
+
+- Analyzes the authenticated user's financial information.
+- Considers actual transactions, budgets, and savings goals.
+- Provides personalized spending explanations.
+- Generates recommendations to improve spending and saving habits.
+- Uses Google's Gemini API for AI-generated insights.
+
+### 6. Financial Analytics
+
+- View monthly income, expenses, and net cash flow.
+- Compare financial performance with previous months.
+- Visualize six-month expense trends.
+- Analyze category-wise spending.
+- Monitor savings contributions and budget performance.
+
+### 7. Monthly Reports
+
+- Generate monthly financial summaries.
+- View category-wise transaction statements.
+- Review savings goal progress.
+- Export financial reports in CSV and PDF formats.
 
 ---
 
-## 🧩 System Architecture
+## 📸 Application Screenshots
+
+### 1. Login Page
+
+### 2. Registration Page
+
+### 3. Dashboard
+
+### 4. Transaction Management
+
+### 5. Budget Management
+
+### 6. Savings Goals
+
+### 7. AI Personal Spending Advisor
+
+### 8. Financial Analytics
+
+### 9. Monthly Reports
+
+---
+
+## 🏗️ System Architecture
+
+FinTrack AI follows a client-server architecture.
 
 ```text
-Frontend (React.js)
-        ↓
-REST API Calls (Axios)
-        ↓
-Backend Server (Node.js + Express.js)
-        ↓
-MongoDB Atlas Database
+             User
+              |
+              v
+      React Frontend
+       (Vercel)
+              |
+         REST APIs
+              |
+              v
+      Node.js + Express
+        (Render)
+              |
+       ----------------
+       |              |
+       v              v
+   MongoDB Atlas   Gemini API
+   (Database)     (AI Advisor)
 ```
+
+### Application Workflow
+
+1. Users register and log in to the application.
+2. The frontend communicates with the backend through REST APIs.
+3. The backend authenticates users and processes requests.
+4. User-specific financial information is stored in MongoDB Atlas.
+5. The analytics module processes financial records and generates insights.
+6. The AI Spending Advisor uses relevant financial data to generate personalized recommendations.
 
 ---
 
-## 📂 Project Structure
+## 🛠️ Technology Stack
 
-```text
-smart-expense-tracker-backend/
-│
-├── config/
-│   └── db.js
-│
-├── controllers/
-│   ├── expenseController.js
-│   └── userController.js
-│
-├── models/
-│   ├── Expense.js
-│   └── User.js
-│
-├── routes/
-│   ├── expenseRoutes.js
-│   └── userRoutes.js
-│
-├── smart-expense-tracker-frontend/
-│   ├── public/
-│   ├── src/
-│   └── package.json
-│
-├── .env
-├── package.json
-└── server.js
-```
+| Category            | Technologies           |
+| ------------------- | ---------------------- |
+| Frontend            | React 19, JavaScript   |
+| Styling             | Tailwind CSS           |
+| UI Icons            | React Icons            |
+| API Communication   | Axios                  |
+| Backend             | Node.js, Express.js    |
+| Database            | MongoDB Atlas          |
+| ODM                 | Mongoose               |
+| Authentication      | JWT, bcrypt            |
+| AI Integration      | Google Gemini API      |
+| Report Generation   | jsPDF, jsPDF-AutoTable |
+| Version Control     | Git, GitHub            |
+| Frontend Deployment | Vercel                 |
+| Backend Deployment  | Render                 |
 
----
-
-## ⚙️ Installation & Setup
-
-### 1️⃣ Clone Repository
-
-```bash
-git clone https://github.com/nithi-05K/smart-expense-tracker-backend.git
-```
-
----
-
-### 2️⃣ Backend Setup
-
-Navigate to backend folder:
-
-```bash
-cd smart-expense-tracker-backend
-```
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Run backend server:
+### 5. Start the Backend
 
 ```bash
 npm run dev
 ```
 
-Backend runs on:
+The backend will run locally on:
 
 ```text
 http://localhost:5000
 ```
 
----
+### 6. Install Frontend Dependencies
 
-### 3️⃣ Frontend Setup
-
-Navigate to frontend folder:
+Open another terminal:
 
 ```bash
 cd smart-expense-tracker-frontend
-```
-
-Install dependencies:
-
-```bash
 npm install
 ```
 
-Run frontend:
+### 7. Configure Frontend Environment
+
+Create a `.env` file inside the frontend directory:
+
+```env
+REACT_APP_API_URL=http://localhost:5000/api
+```
+
+### 8. Start the Frontend
 
 ```bash
 npm start
 ```
 
-Frontend runs on:
+The frontend will run locally on:
 
 ```text
 http://localhost:3000
@@ -166,17 +207,18 @@ http://localhost:3000
 
 ---
 
-## 🔗 API Endpoints
+## 🚀 Deployment
 
-### Expense APIs
+The application is deployed using the following services:
 
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | /api/expenses | Fetch all expenses |
-| POST | /api/expenses/add | Add new expense |
-| DELETE | /api/expenses/:id | Delete expense |
+| Component  | Platform          |
+| ---------- | ----------------- |
+| Frontend   | Vercel            |
+| Backend    | Render            |
+| Database   | MongoDB Atlas     |
+| AI Service | Google Gemini API |
 
----
+The frontend communicates with the deployed backend through the configured API URL. The backend uses environment variables for database connectivity, authentication, AI integration, and allowed frontend origins.
 
 ## 🚀 Deployment
 - Frontend deployed on Vercel
@@ -185,6 +227,12 @@ http://localhost:3000
 
 ---
 
-## 👨‍💻 Author
+## 👩‍💻 Author
 
-**Nithitha** 
+**Nithitha K**
+
+---
+
+\<p align="center">
+&#x20; \<strong>FinTrack AI – Track Better. Save Smarter. Spend Wisely.\</strong>
+\</p>
