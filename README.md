@@ -16,10 +16,8 @@
 ---
 
 ## 🌐 Live Demo
-
-- **Frontend Application:** [FinTrack AI – Live](https://fintrack-ai-nithitha.vercel.app)
-- **Backend API:** [Render Backend Service](https://smart-expense-tracker-api-4yqz.onrender.com)
-- **GitHub Repository:** [View Source Code](https://github.com/nithi-05/FinTrack-AI-Intelligent-Personal-Finance-Management-System)
+Frontend: https://smart-expense-tracker-backend-theta.vercel.app/
+Backend:  https://smart-expense-tracker-api-4yqz.onrender.com
 
 ---
 
@@ -57,7 +55,9 @@ The system combines full-stack web development, secure user authentication, fina
 - Edit or remove existing budgets.
 - Monitor spending against budget limits.
 
-### 4. Savings Goals
+### Deployment
+- Vercel
+- Render
 
 - Create personal savings goals.
 - Set target amounts and track progress.
@@ -220,14 +220,10 @@ The application is deployed using the following services:
 
 The frontend communicates with the deployed backend through the configured API URL. The backend uses environment variables for database connectivity, authentication, AI integration, and allowed frontend origins.
 
----
-
-## ⚠️ Limitations
-
-- AI-generated recommendations depend on the accuracy and availability of the financial data provided.
-- AI-generated insights are informational and should not be treated as professional financial advice.
-- The application requires an internet connection to access its deployed services.
-- Availability of AI recommendations depends on the configured Gemini API and its usage limits.
+## 🚀 Deployment
+- Frontend deployed on Vercel
+- Backend deployed on Render
+- Database hosted on MongoDB Atlas
 
 ---
 
