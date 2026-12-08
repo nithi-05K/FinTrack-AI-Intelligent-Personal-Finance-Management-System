@@ -1,136 +1,42 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
-}
+/* FinTrack AI Theme & Utilities */
 
 body {
-  background: #e5e7eb;
+  background-color: #f8fafc;
+  color: #0f172a;
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
-.app {
-  max-width: 1200px;
-  margin: auto;
-  padding: 30px;
+/* Custom modern scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
 }
 
-h1 {
-  text-align: center;
-  font-size: 60px;
-  margin-bottom: 40px;
-  font-weight: bold;
+::-webkit-scrollbar-track {
+  background: transparent;
 }
 
-.cards {
-  display: flex;
-  gap: 30px;
-  margin-bottom: 40px;
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
 }
 
-.card {
-  flex: 1;
-  padding: 30px;
-  border-radius: 20px;
-  color: white;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
 }
 
-.balance {
-  background: white;
-  color: black;
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
-.income {
-  background: #22c55e;
-}
-
-.expense {
-  background: #ef4444;
-}
-
-.card h2 {
-  font-size: 35px;
-  margin-bottom: 20px;
-}
-
-.card p {
-  font-size: 45px;
-  font-weight: bold;
-}
-
-.form-container {
-  background: white;
-  padding: 40px;
-  border-radius: 20px;
-  margin-bottom: 40px;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
-}
-
-.form-container h2 {
-  font-size: 50px;
-  margin-bottom: 30px;
-}
-
-.form-container input,
-.form-container select {
-  padding: 18px;
-  margin-right: 15px;
-  border-radius: 12px;
-  border: 1px solid #ccc;
-  font-size: 22px;
-}
-
-.form-container input {
-  width: 30%;
-}
-
-.form-container button {
-  padding: 18px 35px;
-  background: #2563eb;
-  color: white;
-  border: none;
-  border-radius: 12px;
-  cursor: pointer;
-  font-size: 22px;
-  font-weight: bold;
-}
-
-.form-container button:hover {
-  background: #1d4ed8;
-}
-
-.expense-list h2 {
-  font-size: 50px;
-  margin-bottom: 25px;
-}
-
-.expense-item {
-  background: white;
-  padding: 25px;
-  border-radius: 15px;
-  margin-bottom: 20px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
-}
-
-.expense-item h3 {
-  font-size: 28px;
-}
-
-.expense-item p {
-  font-size: 22px;
-  margin-top: 10px;
-}
-
-.expense-item button {
-  background: red;
-  color: white;
-  border: none;
-  padding: 12px 22px;
-  border-radius: 10px;
-  cursor: pointer;
-  font-size: 18px;
+.animate-fade-in {
+  animation: fadeIn 0.25s ease-out forwards;
 }
