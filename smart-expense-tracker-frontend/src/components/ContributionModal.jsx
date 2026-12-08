@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { FiX, FiCheck, FiTrash2 } from 'react-icons/fi';
+import { FiX, FiCheck } from 'react-icons/fi';
 import { savingsGoalApi } from '../services/api';
 
 export default function ContributionModal({ isOpen, onClose, goalId = null, refresh }) {

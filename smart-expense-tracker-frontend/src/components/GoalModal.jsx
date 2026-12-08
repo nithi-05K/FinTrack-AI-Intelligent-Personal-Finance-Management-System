@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { FiX, FiCheck, FiEdit2, FiTrash2 } from 'react-icons/fi';
+import { FiX, FiCheck, FiTrash2 } from 'react-icons/fi';
 import { savingsGoalApi } from '../services/api';
 
 export default function GoalModal({ isOpen, onClose, goal = null, refresh }) {

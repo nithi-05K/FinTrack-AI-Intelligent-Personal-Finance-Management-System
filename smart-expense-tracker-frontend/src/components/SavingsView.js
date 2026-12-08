@@ -1,22 +1,12 @@
 import React, { useEffect, useState } from "react";
 
 import { savingsGoalApi } from "../services/api";
-import { FiTarget, FiShield, FiTrendingUp, FiPlus, FiEdit2, FiTrash2 } from "react-icons/fi";
+import { FiTarget, FiShield, FiPlus } from "react-icons/fi";
 import { formatCurrency } from "../utils/formatters";
 import GoalModal from "./GoalModal";
 import ContributionModal from "./ContributionModal";
 
-export default function SavingsView({ transactions = [] }) {
-  const totalIncome = transactions
-    .filter((t) => t.type === "income")
-    .reduce((sum, t) => sum + (Number(t.amount) || 0), 0);
-
-  const totalExpense = transactions
-    .filter((t) => t.type === "expense")
-    .reduce((sum, t) => sum + (Number(t.amount) || 0), 0);
-
-  const netSavings = Math.max(0, totalIncome - totalExpense);
-
+export default function SavingsView() {
   const [goals, setGoals] = useState([]);
   const [loading, setLoading] = useState(true);
   const [modalOpen, setModalOpen] = useState(false);
